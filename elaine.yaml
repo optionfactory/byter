@@ -2,7 +2,7 @@
 schema_version: 1
 name: byter
 type: library
-tier: tier2
-lifecycle: unmaintained
+tier: tier4
+lifecycle: end-of-life
 stewards:
   - Lorenzo Caenazzo
